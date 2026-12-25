@@ -88,7 +88,7 @@ Numbers marked `(?)`, "about" and "usually" are habits of the trade or guesses, 
 |---|---|---|
 | [audio-style-skills](https://github.com/NoxLoveYa/audio-style-skills) | the shape of the pages, the installer | MIT |
 | [art-style-skills](https://github.com/NoxLoveYa/art-style-skills) | the philosophy: pointers, name it in one line, check the match | MIT |
-| [human-writing](https://github.com/NoxLoveYa/opencode-agents) | optional last step; the list our own texts were read against | none stated, so the idea only |
+| [human-writing](https://github.com/NoxLoveYa/opencode-agents) | optional last step; the list our own texts were read against | same author |
 
 The game writers and researchers we learned from are in `SOURCES.md`.
 
