@@ -2,6 +2,7 @@
 name: writing-dialogue
 description: "Load this, after `writing-direction`, before you write or change any line a game character says or any text about an object in a game, even one line inside a coding task: NPC dialogue, barks, quest text, tutorial lines, shop and item text, signs. How to find the character in the project first, a character card, lines that sound spoken, habits that sound fake, variants, text box limits, localisation, ratings and filters, handing over in the project's own format."
 metadata:
+  opencode/autoinvoke: false
   writing-style-skills: true
 ---
 

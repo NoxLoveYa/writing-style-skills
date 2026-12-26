@@ -2,6 +2,7 @@
 name: writing-posts
 description: "Load this, after `writing-direction`, before you write any text that tells people about something: a message to friends, a Discord, Reddit or X post, an announcement, GitHub release notes, a README, a store or game page on Steam, Roblox or itch.io. Facts first, message or public post, length, formatting that renders, what reads as an advert, community rules on self-promotion and AI text."
 metadata:
+  opencode/autoinvoke: false
   writing-style-skills: true
 ---
 

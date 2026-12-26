@@ -42,13 +42,14 @@ cd writing-style-skills
 Copying the folders inside `skills/` by hand works just as well. The installer never replaces a skill of the same name that is not from
 this repo.
 
-All four show in the skill list. Agents missed hidden skills when the text was a small part of another job, so each description says when to
-load it.
-
 ### Make sure it loads
 
-An agent that is busy with code may not notice that a shopkeeper's line is a writing task. The skill's description says so, and a rule in your
-global `AGENTS.md` (OpenCode) or `CLAUDE.md` (Claude Code) says it again in every session:
+In OpenCode only `writing-direction` shows in the skill list. It names the other three, which stay hidden (`opencode/autoinvoke: false`)
+and cost no context until one is loaded. Tools that do not know this key list them all.
+
+So everything depends on `writing-direction` being loaded, and an agent that is busy with code may not notice that a shopkeeper's line is
+a writing task. Its description says so, and a rule in your global `AGENTS.md` (OpenCode) or `CLAUDE.md` (Claude Code) says it again in
+every session:
 
 ```markdown
 - Before you write or rewrite words that a player or a reader will see (NPC dialogue, quest, tutorial, item and sign text, posts, messages,

@@ -111,7 +111,7 @@ foreach ($dir in $skills) {
     if ($head -notmatch "(?m)^name: $([regex]::Escape($id))$") { $problems += "${id}: name does not match the folder" }
     if ($head -notmatch '(?m)^description: "(?:[^"\\]|\\.)+"$') { $problems += "${id}: description must be one line in double quotes" }
     if (-not (Test-Marker $head)) { $problems += "${id}: missing 'writing-style-skills: true' under metadata" }
-    if ($head -match 'opencode/autoinvoke: false') { $problems += "${id}: 'opencode/autoinvoke: false' hides it from the skill list, so agents miss it" }
+    if (($id -eq $router) -eq ($head -match 'opencode/autoinvoke: false')) { $problems += "${id}: only $router is listed, every other skill has 'opencode/autoinvoke: false'" }
     foreach ($md in Get-ChildItem -LiteralPath $dir.FullName -Recurse -File -Filter *.md) {
         $label = $md.FullName.Substring($source.Length + 1); $limit = if ($md.Name -eq "SKILL.md") { 5120 } else { 8192 }
         if ($md.Length -gt $limit) { $problems += "${label}: over $limit bytes" }
