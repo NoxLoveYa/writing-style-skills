@@ -1,8 +1,7 @@
 ---
 name: writing-posts
-description: "Messages to friends, posts and public project texts for Reddit, Discord, X, GitHub release notes and READMEs, and store or game pages on Steam, Roblox and itch.io: facts first, message or public post, length, formatting that renders, what reads as an advert, community rules on self-promotion and AI text. Use when a person or project tells people about something they made."
+description: "Load this, after `writing-direction`, before you write any text that tells people about something: a message to friends, a Discord, Reddit or X post, an announcement, GitHub release notes, a README, a store or game page on Steam, Roblox or itch.io. Facts first, message or public post, length, formatting that renders, what reads as an advert, community rules on self-promotion and AI text."
 metadata:
-  opencode/autoinvoke: false
   writing-style-skills: true
 ---
 

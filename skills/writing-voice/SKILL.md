@@ -1,8 +1,7 @@
 ---
 name: writing-voice
-description: "Learn and use a real person's writing voice: which samples count, how to describe habits with frequencies, how to keep a private my-voice profile, how to write from it without caricature, and how to compare a draft with real samples. Use when a text should sound like the user, or when a draft does not sound like them."
+description: "Load this, after `writing-direction`, when a text should sound like the user or another real person, when a draft does not sound like them, or to learn how they write. Which samples count, how to describe habits with frequencies, how to keep a private my-voice profile, how to write from it without caricature, and how to compare a draft with real samples."
 metadata:
-  opencode/autoinvoke: false
   writing-style-skills: true
 ---
 

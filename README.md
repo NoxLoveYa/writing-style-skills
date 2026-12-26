@@ -42,8 +42,8 @@ cd writing-style-skills
 Copying the folders inside `skills/` by hand works just as well. The installer never replaces a skill of the same name that is not from
 this repo.
 
-In OpenCode only `writing-direction` shows in the skill list, so the other three cost no context until one is loaded
-(`opencode/autoinvoke: false`). Tools that do not know this key list all four.
+All four show in the skill list. Agents missed hidden skills when the text was a small part of another job, so each description says when to
+load it.
 
 ### Make sure it loads
 
