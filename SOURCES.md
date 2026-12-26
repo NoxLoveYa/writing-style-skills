@@ -29,11 +29,11 @@ Optional, not included, installed by you.
 | `writing-dialogue` | The Narrative Department, on barks: https://www.thenarrativedept.com/blog/barks | a bark as the answer to a question the player has |
 | `writing-dialogue` | Sarah Beaulieu, writing barks for video games: https://sarah-beaulieu.com/en/writing-barks-for-video-games | inform first, 2 to 10 takes per trigger, repetition annoys |
 | `writing-dialogue` | Emily Short on Elan Ruskin's GDC 2012 talk: https://emshort.blog/2012/03/16/gdc-2012-talk-on-dynamic-dialogue/ | the most specific matching line wins, general ones as fallback, lines that can be interrupted. The talk itself was not opened |
-| `writing-dialogue` | Greg Kasavin on Hades, GeekDad 2019: https://geekdad.com/2019/10/narrative-and-early-access-supergiants-greg-kasavin-discusses-hades-development | big moments once, small lines again after 20 to 30 runs, antagonists who want something opposed to you |
-| `writing-dialogue` | Guy Hasson, 10 dialogue don'ts, Game Developer 2011: https://gamedeveloper.com/design/story-design-tips-10-dialogue-don-ts | names in every line, direct answers, stated subtext, characters who describe their own speech |
+| `writing-dialogue` | Greg Kasavin on Hades, GeekDad 2019: https://geekdad.com/2019/10/narrative-and-early-access-supergiants-greg-kasavin-discusses-hades-development | big moments once, small lines again after 20 to 30 runs |
+| `writing-dialogue` | Guy Hasson, 10 dialogue don'ts, Game Developer 2011: https://gamedeveloper.com/design/story-design-tips-10-dialogue-don-ts | names in every line. We do not follow its advice against direct answers |
 | `writing-dialogue` | 8 key principles of writing effective game dialogue, Game Developer: https://gamedeveloper.com/game-platforms/8-key-principles-of-writing-effective-game-dialogue | barks need a purpose, an implied meaning and variety |
 | `writing-dialogue` | 6 tips for funny game dialogue, Game Developer: https://gamedeveloper.com/design/6-tips-for-writing-video-game-dialogue-that-s-actually-funny | comedy out of what a character wants, brevity |
-| `writing-dialogue` | Blurb, distinct voices and traits: https://app.blurbbio.com/writing-practice/character/distinct-voices-and-traits | the swap test for characters; we use it on single lines |
+| `writing-dialogue` | Blurb, distinct voices and traits: https://app.blurbbio.com/writing-practice/character/distinct-voices-and-traits | the swap test for characters; we use it on a set of lines |
 
 ## Text boxes, translation, ratings
 

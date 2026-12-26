@@ -1,6 +1,6 @@
 ---
 name: writing-dialogue
-description: "Lines for game characters: NPC dialogue, barks, quest text, tutorial lines, shop and item text. Finding the character in the project first, a short character card, one job per line, variants, subtext, the swap test, text box limits, localisation, age rating and platform filters, and handing over in the project's own format. Use when a character in a game says something or an object is described."
+description: "Lines for game characters: NPC dialogue, barks, quest text, tutorial lines, shop and item text. Finding the character in the project first, a character card, lines that sound spoken, habits that sound fake, variants, text box limits, localisation, ratings and filters, handing over in the project's own format. Use when a character in a game says something or an object is described."
 metadata:
   opencode/autoinvoke: false
   writing-style-skills: true
@@ -8,88 +8,99 @@ metadata:
 
 # Dialogue for games
 
-Pointers, not rules. A line belongs to one character, in one place, at one moment. The player came to play, so it is short.
+The character is talking to the player, so write what a person in that spot would say to them, out loud and in one go. Most lines are plain,
+and an ordinary line that sounds spoken beats a clever one.
 
-The character does not speak in the user's voice. Leave `my-voice` closed unless they ask for a character based on themselves.
+Leave `my-voice` closed: the character does not speak in the user's voice.
 
 ## Find the character first
 
-Search the project for the name and the id. Look at names, lore, quests, existing lines in every language file, the model and its animations,
-the place where they stand, and what the player has just done when they meet. List what you found, with paths:
+Search the project for the name and the id: lore, quests, existing lines in every language file, the model and its animations, the place where
+they stand, what the player has just done when they meet. List it with paths:
 
 ```text
 Ilse, potion seller
-  role          data/npcs/ilse.json:3
-  lines so far  locale/en.csv:212-219   short; never says please
-  looks         models/ilse.glb         apron, ink on two fingers
+  lines so far  locale/en.csv:212-219   chatty, asks how the last potion went
   place         scenes/market.tscn      stall beside the tax office
   just before   quests/q04.json         player brought back a ledger
-  not found     why she stays in this town
 ```
 
-The ink and the tax office are already half a character. Existing lines win over your idea; if they contradict each other, ask.
+Existing lines win over your idea; if they contradict each other, ask.
 
 ## Little there? A card
 
-Five lines, with everything you made up marked. Show it before you write forty lines.
+A few lines, with everything you made up marked. Show it before you write forty lines.
 
 ```text
 Ilse
   wants          to sell the stall and leave before the audit   [invented]
-  to the player  takes them for an inspector, so too helpful    [invented]
+  to the player  friendly, but suspects they are an inspector   [invented]
+  brings up      whether the potion worked, how much to take    [invented]
   knows / not    every debt in the market / that q04 cleared hers
-  speech         3 to 8 words; "legal", "receipt"; never "sorry", never a greeting
-  contradiction  cheats on tax, never on a dose                 [invented]
+  speech         whole sentences, says a bit too much when nervous
+  quirk, rare    offers to show her receipts                    [invented]
 ```
 
-**Want** drives the lines: an antagonist wants something that is in the player's way, and has reasons. **What they do not know** keeps them from
-explaining the plot. Two habits of speech are plenty; a dialect in every word is tiring and hard to translate.
+**What they bring up** and **how they treat the player** carry most of the character. **What they do not know** keeps them from explaining the
+plot. One quirk is plenty, in perhaps one line out of five `(?)`.
 
 ## Write
 
-- **One job per line:** tell, ask, warn, tempt, refuse, react. Two jobs, two lines.
-- **Say less than they mean.** People talk about the shelf when they are afraid of the audit.
-- **Answer past the question.** Somebody with a plan of their own rarely replies word for word.
-- **The instruction stays plain.** If the character is oblique, the quest log or the button prompt says exactly what to do.
-- **Notice the player:** what they carry, did or broke. It is worth more than lore.
+- **Say the thing.** Asked where the mill is, they say where it is. Only someone with something to hide talks around it.
+- **Let it run.** People join their thoughts with "so", "but" and "because", and give the reason along with the request.
+- **One thing per line**, and then stop.
+- **Notice the player:** what they carry, did or broke, when a person would mention it.
+- The quest log or the button prompt gives the exact instruction, so the character does not have to.
 - Plan first meeting, repeat, idle, success and failure from the start.
 
-Variants, barks, lengths, translation, ratings and formats: `references/line-craft.md`.
+Variants, barks, subtext, lengths, translation, ratings and formats: `references/line-craft.md`.
 
-### Examples, all invented
+## What sounds fake
 
-> **Flat:** Welcome, traveler! I sell the finest potions in all the land.
+Look for these in every draft:
+
+- strings of fragments, two to four words each
+- a punchline at the end of every line
+- "X. Y. Not Z." patterns
+- the same quirk in line after line
+- a riddle where a person would simply say it
+- clever wordplay in an ordinary moment
+
+> **Overdone:** You again. With a bag. Inspectors have bags. / You paid. Inspectors never pay.
 >
-> **Ilse, first meeting:** Everything on this shelf is legal. The shelf below is also legal. Don't look at the shelf below.
+> **Ilse, first meeting:** Hi, have a look around, everything's got a price on it. And I've got the receipts, if that's what you're here for.
 >
-> **Repeat:** You again. With a bag. Inspectors have bags.
+> **Back after buying:** Oh, you're back! Did the last one work all right?
 >
-> **After a purchase:** You paid. Inspectors never pay.
+> **Selling:** Thanks! Just take half of it at a time, the whole thing will knock you out.
+>
+> **Idle:** Take your time, I'm here until six anyway.
+
+The receipts come up once. The rest is a seller who cares about her customers.
 
 > **Flat:** Wolves are attacking my farm! Please kill 5 wolves.
 >
-> **Dorrit, fence mender:** Five, at the north fence. My son counted. He counts when he's scared.
+> **Dorrit, farmer:** There's wolves at the north fence again and I can't leave my son on his own. Could you chase them off for me?
 >
 > **Quest log:** Drive off the wolves at the north fence (0/5)
 
-Dorrit never says that she is worried. The log does the explaining, so she does not have to.
+> **Flat:** The mill is to the north.
+>
+> **Tobin, stable boy:** It's just up the road, you'll see it after the bridge. Say hi to my aunt if she's there!
 
 ## Check
 
-- **Swap test:** give the line to another character in the same scene. Still fits? It is not finished.
-- **Read-aloud test:** ask the person to say it. Where they stumble, the sentence is too long.
-- **Cover the name.** Can you tell who speaks from three lines?
+- **Out loud:** would a real person say this to somebody?
+- **Swap test, on the whole set:** read five or more lines together. If any other character could have all of them, add something only this
+  one would bring up. A single line may fit anyone: "Yeah, it's 200 for that one" is right as it is.
 - **In the box:** the longest line, in the real font, in the longest language you have.
-- **The tenth time:** would you still want to hear it?
 - **True in the game:** nothing the character cannot know yet, no feature that does not exist.
-
-Give two or three candidates for the lines players will hear most, with different ideas in them. The person picks.
 
 ## Hand over
 
 In the format the project uses already: same file, same key pattern, speaker, language columns. Add new keys; do not rename old ones. Say what
-is invented, which lines need a trigger that does not exist yet, and what you did not test in the game.
+is invented, which lines need a new trigger, and what you did not test in the game.
 
-If the game goes to Steam or itch.io, tell the person that lines written with AI belong in the AI disclosure there.
+On Steam or itch.io, lines written with AI belong in the AI disclosure: tell the person.
 
 `human-writing`, if installed, can run last. The character's habits win over its list.

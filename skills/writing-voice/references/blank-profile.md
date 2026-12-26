@@ -3,7 +3,7 @@
 Copy this into a skill folder named `my-voice`, outside any public repo: `~/.config/opencode/skills/my-voice/` for OpenCode,
 `~/.claude/skills/my-voice/` for Claude Code. If that folder is synced to a repo, check that the repo is private.
 
-Fill what you have counted. Delete the lines you know nothing about: an empty line invites a guess.
+Fill what you have counted, and delete the lines you know nothing about.
 
 ## `SKILL.md`
 
@@ -22,17 +22,17 @@ Read the samples of the language you write in first: samples-<language>.md in th
 
 ## Everywhere
 
-- Length: <usual words per message, per sentence, and the longest>
-- Openings: <what comes first, x of y>
-- Endings: <how it stops, x of y>
-- Casing and punctuation: <x of y>
+- Order: <what I say first, what after it, what I leave out>
+- Sentences: <how I join thoughts, run-ons, fragments, x of y>
+- Length: <usual words per message, and the longest>
+- Openings and endings: <x of y>
 - Words I use: <word, how often, for what>
 - Words I never use: <...>
 - Saying no, asking for something: <...>
 - Funny: <what kind, about whom, how often>
 - Annoyed / enthusiastic: <what changes>
-- Explaining something technical: <what order, how much is assumed>
-- Never: <...>
+- Explaining something technical: <how much is assumed>
+- Punctuation, casing, abbreviations: <x of y>
 - Rare, so not in every text: <...>
 
 ## What changes per place

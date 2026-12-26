@@ -1,7 +1,8 @@
 # writing-style-skills
 
 Agent skills about **writing in somebody's voice**: finding out who speaks, collecting the facts, writing like that person or that game
-character, and noticing when a draft does not sound like them.
+character, and noticing when a draft does not sound like them. The idea behind all of it: say it the way that person would say it out loud, in one
+go, and stop.
 
 They are for posts, announcements, release notes, READMEs and store pages, and for NPC lines, barks, quests and item text. They are the
 sibling of [audio-style-skills](https://github.com/NoxLoveYa/audio-style-skills) for sound and
@@ -19,10 +20,10 @@ others it needs.
 
 | Skill | Holds |
 |---|---|
-| `writing-direction` | naming the speaker and the reader in one line, what to gather, picking the voice, missing facts, the check |
-| `writing-voice` | which samples count, habits with frequencies, writing without caricature, comparing a draft with samples; a blank profile |
-| `writing-posts` | facts first, the opening, what reads as an advert, community rules; Reddit, Discord, X, GitHub, Steam, Roblox, itch.io |
-| `writing-dialogue` | finding the character in the project, the character card, one job per line, variants, barks, subtext, translation, ratings, formats |
+| `writing-direction` | saying it out loud, naming the speaker and the reader in one line, what to gather, picking the voice, missing facts, the check |
+| `writing-voice` | which samples count, order and sentence building before casing, habits with frequencies, writing without caricature, comparing a draft with samples; a blank profile |
+| `writing-posts` | facts first, a message to friends or a public post, what reads as an advert, community rules; Reddit, Discord, X, GitHub, Steam, Roblox, itch.io |
+| `writing-dialogue` | finding the character in the project, the character card, lines that sound spoken, habits that sound fake, variants, barks, subtext, translation, ratings, formats |
 
 All people, games and characters in the examples are invented.
 
@@ -75,7 +76,7 @@ Numbers marked `(?)`, "about" and "usually" are habits of the trade or guesses, 
 - A `SKILL.md` has at most 5 KB, a reference page at most 8 KB. Name every reference page in its own `SKILL.md`.
 - New place to post: a section in `skills/writing-posts/references/places.md` with what readers expect, length, opening, what renders, what puts
   them off. Add the words people use for it to the table in `writing-direction`.
-- Examples are invented and short, and the "after" has to be good enough to use.
+- Examples are invented. Read each "after" out loud: it has to sound like a person saying it to someone.
 - Leave "must" and "never" to consent, privacy and the rules of a platform.
 - Say when a number is a guess. Open the page behind a fact and add it to `SOURCES.md`.
 - Run `./install.ps1 -Check`.
