@@ -45,6 +45,18 @@ this repo.
 In OpenCode only `writing-direction` shows in the skill list, so the other three cost no context until one is loaded
 (`opencode/autoinvoke: false`). Tools that do not know this key list all four.
 
+### Make sure it loads
+
+An agent that is busy with code may not notice that a shopkeeper's line is a writing task. The skill's description says so, and a rule in your
+global `AGENTS.md` (OpenCode) or `CLAUDE.md` (Claude Code) says it again in every session:
+
+```markdown
+- Before you write or rewrite words that a player or a reader will see (NPC dialogue, quest, tutorial, item and sign text, posts, messages,
+  announcements, release notes, READMEs, store pages), load the `writing-direction` skill, then only the skills it names. This also holds for a
+  single line, or when the text is a small part of a coding task. It is not needed for button labels, error messages, code comments or commit
+  messages.
+```
+
 ## Your own voice: `my-voice`
 
 The skills look for a private skill named `my-voice` and work without it. To make one:

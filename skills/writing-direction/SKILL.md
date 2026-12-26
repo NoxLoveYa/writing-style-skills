@@ -1,6 +1,6 @@
 ---
 name: writing-direction
-description: "Start here when a text should sound like someone: a post, chat message, announcement, release note, README or store page in the user's own voice, or lines for a game character (NPC dialogue, barks, quests, tutorials, item text), or a request like 'write it like me' or 'it sounds like AI'. Helps find out who speaks, to whom and where it is read, gather the facts from the project, pick the voice, draft and check. Routes to voice profiles, posts and game dialogue."
+description: "Load this before you write or rewrite any words a player or a reader will see, even a single line or a small part of a coding task: NPC dialogue, barks, quests, tutorial, item and sign text, a Discord message, Reddit or X post, announcement, devlog, release notes, README or store page. Also for 'write it like me', 'make it human' or 'it sounds like AI'. Start here: it finds who speaks, to whom and where it is read, gathers the facts, picks the voice, and names the one or two hidden skills to load next (voice profiles, posts, game dialogue). Not for button labels, error messages, code comments or commit messages."
 metadata:
   writing-style-skills: true
 ---
